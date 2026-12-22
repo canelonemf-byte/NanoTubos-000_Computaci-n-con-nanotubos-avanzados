@@ -5,55 +5,55 @@
     "distance_angstrom": 1.595,
     "n_electrons": 4,
     "n_orbitals": 6,
-    "e_rhf_hartree": -7.862023860127118,
-    "e_fci_hartree": -7.882401932290224,
-    "e_corr_hartree": -0.02037807216310661,
-    "e_corr_ev": -0.55451559257891,
+    "e_rhf_hartree": -7.862023860127123,
+    "e_fci_hartree": -7.882401932290228,
+    "e_corr_hartree": -0.020378072163104832,
+    "e_corr_ev": -0.5545155925788617,
     "evidence_level": "E3_ab_initio_cluster"
   },
   "cnt_ring_li_scan": {
     "system": "C6H6_Li+",
     "note": "Modelo m\u00ednimo de anillo sp2 (no representa un cristal peri\u00f3dico Li6PS5Cl).",
     "basis": "sto-3g",
-    "e_separated_mp2_hartree": -235.37805029616007,
+    "e_separated_mp2_hartree": -235.37805029616013,
     "optimal_z_angstrom": 1.8,
-    "min_interaction_ev": -3.7401627008036478,
+    "min_interaction_ev": -3.7401627008144755,
     "scan": [
       {
         "z_angstrom": 1.8,
-        "e_rhf_hartree": -235.15982035592566,
-        "e_mp2_hartree": -235.51549874024127,
-        "e_interaction_ev": -3.7401627008036478
+        "e_rhf_hartree": -235.15982035592612,
+        "e_mp2_hartree": -235.51549874024172,
+        "e_interaction_ev": -3.7401627008144755
       },
       {
         "z_angstrom": 2.0,
-        "e_rhf_hartree": -235.1514896746819,
-        "e_mp2_hartree": -235.5074879068559,
-        "e_interaction_ev": -3.5221768194024725
+        "e_rhf_hartree": -235.151489674682,
+        "e_mp2_hartree": -235.50748790685603,
+        "e_interaction_ev": -3.5221768194040193
       },
       {
         "z_angstrom": 2.3,
-        "e_rhf_hartree": -235.13007144118623,
-        "e_mp2_hartree": -235.48673636785054,
-        "e_interaction_ev": -2.957498676328547
+        "e_rhf_hartree": -235.13007144118595,
+        "e_mp2_hartree": -235.48673636785026,
+        "e_interaction_ev": -2.957498676319266
       },
       {
         "z_angstrom": 2.8,
-        "e_rhf_hartree": -235.0903214114864,
-        "e_mp2_hartree": -235.44712082781666,
-        "e_interaction_ev": -1.8795049151232797
+        "e_rhf_hartree": -235.09032141148595,
+        "e_mp2_hartree": -235.4471208278162,
+        "e_interaction_ev": -1.8795049151093586
       },
       {
         "z_angstrom": 3.5,
-        "e_rhf_hartree": -235.05189087261545,
-        "e_mp2_hartree": -235.40672763755916,
-        "e_interaction_ev": -0.7803502133186623
+        "e_rhf_hartree": -235.05189087261613,
+        "e_mp2_hartree": -235.40672763755984,
+        "e_interaction_ev": -0.7803502133356769
       },
       {
         "z_angstrom": 6.0,
-        "e_rhf_hartree": -235.02784387672668,
-        "e_mp2_hartree": -235.37991981806,
-        "e_interaction_ev": -0.05087228251405225
+        "e_rhf_hartree": -235.02784387672645,
+        "e_mp2_hartree": -235.37991981805976,
+        "e_interaction_ev": -0.050872282506318305
       }
     ],
     "evidence_level": "E3_ab_initio_cluster"
