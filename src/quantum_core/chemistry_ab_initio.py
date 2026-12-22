@@ -139,3 +139,38 @@ if __name__ == "__main__":
         f"[C6H6+Li+] z_opt={scan['optimal_z_angstrom']:.2f} A | "
         f"E_int={scan['min_interaction_ev']:.3f} eV -> guardado en {out}"
     )
+
+
+def export_lih_active_space(
+    output_path: Path = Path("data/lih_active_space.json"),
+    distance_angstrom: float = 1.595,
+    basis: str = "sto-3g",
+) -> dict[str, Any]:
+    """Exporta integrales CASCI(2e, 2o) reales de LiH (4 qubits) para VQE en Qiskit [MODELO]."""
+    from pyscf import ao2mo, mcscf  # type: ignore[import-not-found]
+
+    gto, scf, _, _ = _require_pyscf()
+    mol = gto.M(atom=f"Li 0 0 0; H 0 0 {distance_angstrom:.6f}", basis=basis, verbose=0)
+    mf = scf.RHF(mol).run()
+
+    mc = mcscf.CASCI(mf, ncas=2, nelecas=2)
+    mc.kernel()
+    h1_eff, e_core = mc.get_h1eff()
+    eri_eff = ao2mo.restore(1, mc.get_h2eff(), 2)
+
+    payload: dict[str, Any] = {
+        "system": "LiH",
+        "basis": basis,
+        "distance_angstrom": float(distance_angstrom),
+        "n_active_orbitals": 2,
+        "n_active_electrons": 2,
+        "n_qubits": 4,
+        "e_core_hartree": float(e_core),
+        "e_casci_hartree": float(mc.e_tot),
+        "h1_hartree": h1_eff.tolist(),
+        "eri_hartree": eri_eff.tolist(),
+        "evidence_level": "E3_ab_initio_cluster",
+    }
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    return payload
