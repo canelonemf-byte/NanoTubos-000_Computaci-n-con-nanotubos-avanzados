@@ -7,9 +7,9 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from qiskit import QuantumCircuit
-from qiskit.quantum_info import SparsePauliOp, Statevector
-from scipy.optimize import minimize
+from qiskit import QuantumCircuit  # type: ignore[import-untyped]
+from qiskit.quantum_info import SparsePauliOp, Statevector  # type: ignore[import-untyped]
+from scipy.optimize import minimize  # type: ignore[import-untyped]
 
 
 def _fermionic_creation_op(orbital_idx: int, n_qubits: int) -> SparsePauliOp:
