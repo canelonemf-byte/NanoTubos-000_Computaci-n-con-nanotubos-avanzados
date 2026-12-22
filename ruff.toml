@@ -1,0 +1,2 @@
+﻿[lint.per-file-ignores]
+"tests/Canelone_mf_Research_Edition.py" = ["BLE001", "S110", "N999"]
