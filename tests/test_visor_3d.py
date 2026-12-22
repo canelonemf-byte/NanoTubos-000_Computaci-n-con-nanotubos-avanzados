@@ -20,7 +20,7 @@ def _html() -> str:
 
 
 def _config() -> dict:
-    m = re.search(r'<script type="application/json" id="visor-config">(.*?)</script>', _html(), re.S)
+    m = re.search(r'<script type="application/json" id="visor-config">(.*?)</script>', _html(), re.DOTALL)
     assert m, "falta el bloque visor-config"
     return json.loads(m.group(1))
 

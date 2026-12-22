@@ -73,6 +73,6 @@ def test_duplicados_sha256(tmp_path):
 
 
 def test_cli_codigo_salida_cero():
-    r = subprocess.run([sys.executable, str(AUDITOR)], capture_output=True, text=True, timeout=300)
+    r = subprocess.run([sys.executable, str(AUDITOR)], check=False, capture_output=True, text=True, timeout=300)
     assert r.returncode == 0, r.stdout + r.stderr
     assert "VEREDICTO_PRECOMMIT: PASS" in r.stdout
