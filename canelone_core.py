@@ -1,4 +1,4 @@
-﻿# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Lazaro Lopez Paz (El Prat de Llobregat, Barcelona, Espana)
 """
 Proyecto: Canelone.mf Research Edition — Núcleo Cuántico y CAM-VQE

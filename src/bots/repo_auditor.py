@@ -1,4 +1,4 @@
-﻿"""Auditor pre-commit multiescala canónico para el repositorio NT-000."""
+"""Auditor pre-commit multiescala canónico para el repositorio NT-000."""
 
 from __future__ import annotations
 

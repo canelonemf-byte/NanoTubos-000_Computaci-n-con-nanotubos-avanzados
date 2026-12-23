@@ -1,1 +1,1 @@
-﻿"""Suite de pruebas NT-000."""
+"""Suite de pruebas NT-000."""

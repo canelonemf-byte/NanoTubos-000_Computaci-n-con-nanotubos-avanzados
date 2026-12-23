@@ -1,1 +1,1 @@
-﻿"""Subpaquete de resiliencia de NT-000."""
+"""Subpaquete de resiliencia de NT-000."""

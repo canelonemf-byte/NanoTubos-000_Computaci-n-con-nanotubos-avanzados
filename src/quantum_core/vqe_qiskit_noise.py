@@ -1,4 +1,4 @@
-﻿"""Módulo [MODELO] WP2: Simulación de ruido cuántico realista (T1/T2 y 300 mK) sobre LiH en Qiskit."""
+"""Módulo [MODELO] WP2: Simulación de ruido cuántico realista (T1/T2 y 300 mK) sobre LiH en Qiskit."""
 
 from __future__ import annotations
 

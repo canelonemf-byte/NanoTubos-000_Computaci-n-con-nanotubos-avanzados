@@ -1,4 +1,4 @@
-﻿"""Prueba de integración VQE en Qiskit sobre integrales reales de LiH."""
+"""Prueba de integración VQE en Qiskit sobre integrales reales de LiH."""
 
 from __future__ import annotations
 

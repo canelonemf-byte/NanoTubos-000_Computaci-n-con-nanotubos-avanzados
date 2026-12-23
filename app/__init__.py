@@ -1,1 +1,1 @@
-﻿"""Paquete principal app de NT-000."""
+"""Paquete principal app de NT-000."""

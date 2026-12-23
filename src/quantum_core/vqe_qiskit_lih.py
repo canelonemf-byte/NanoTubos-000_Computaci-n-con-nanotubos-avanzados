@@ -1,4 +1,4 @@
-﻿"""Módulo [MODELO] WP2: VQE en Qiskit conectado a integrales ab initio reales de LiH."""
+"""Módulo [MODELO] WP2: VQE en Qiskit conectado a integrales ab initio reales de LiH."""
 
 from __future__ import annotations
 

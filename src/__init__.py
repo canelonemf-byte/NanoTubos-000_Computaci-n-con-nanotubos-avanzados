@@ -1,1 +1,1 @@
-﻿"""Paquete de código fuente NT-000."""
+"""Paquete de código fuente NT-000."""
